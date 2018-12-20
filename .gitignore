@@ -3,3 +3,5 @@ gh-pages/node_modules
 *lock*
 .stfolder
 apply-colors-original.sh
+config.bat
+node_modules
